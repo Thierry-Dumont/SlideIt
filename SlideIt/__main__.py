@@ -1,4 +1,4 @@
-from SlideIt.slidemaker import *
+from SlideIt.slideit import *
 from  SlideIt.JinjaLoader import *
 #
 if __name__ == "__main__":
