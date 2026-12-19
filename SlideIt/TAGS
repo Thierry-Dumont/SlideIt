@@ -1,0 +1,31 @@
+
+BuildLaTeX.py,107
+def slide2latex(11,253
+def BuildLaTeXMultiple(44,1099
+def tographics(84,2444
+def ajust_params(119,3635
+
+Except.py,70
+class ExceptSl(5,129
+    def __init__(9,213
+    def __str__(13,340
+
+JinjaLoader.py,28
+def load_template(105,2334
+
+slideit.py,292
+class slide:slide18,486
+class sub:sub25,678
+    def __init__(43,1228
+    def __lt__(46,1352
+    def parsemodifier(48,1429
+    def parseline(85,2935
+class parameters:parameters115,4071
+def limits(117,4104
+def extract_material(129,4405
+def finish_slide(193,6799
+def main(199,6955
+
+__main__.py,0
+
+__init__.py,0

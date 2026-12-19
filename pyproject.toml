@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling >= 1.26"]
+build-backend = "hatchling.build"
+[project]
+name='SlideIt'
+version='0.1.10'
+authors = [
+  { name="Thierry Dumont", email="thierry@thierry-dumont.fr" },
+]
+dependencies= ["pypandoc","jinja2","pyyaml"]
+description="A simple tool to facilitate the creation of LaTeX Beamer slides"
+readme = "README.md"
+requires-python = ">=3.8"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+
+[project.urls]
+Homepage = "https://github.com/Thierry-Dumont/SlideMaker"
+Issues = "https://github.com/Thierry-Dumont/SlideMaker/issues"
+ 
+[project.scripts]
+slideit = "SlideIt:main"

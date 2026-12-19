@@ -1,0 +1,66 @@
+@parameters
+lang: english
+
+@first_page
+author: Thierry Dumont
+title: "SlideMaker: write slides with no pain"
+date: \today
+
+@slide
+A presentation is a collection of slides.
+
+@sub{1}
+A slide starts with
+```
+@-slide
+```
+@endslide
+
+@slide
+@sub[type=tex]{1,0}
+%
+AAAA
+@sub{1,1}
+Essai
+@endslide
+@slide
+
+Deuxième
+
+
+@sub{1,1}{type=tex}
+blindtext
+% commentaire
+@sub[type=tex,inside_pos=center,boxed=True]{1,2}
+Truc truc
+@image{path=Example/Images/truc.jpg,width=0.7,legend=Quelque chose}
+@endslide
+
+@slide
+Trois
+
+@sub[type=tex,width=0.45,boxed=True]{1,1}
+Here we have a \LaTeX formula:
+
+$$ f(x) = \frac{\sin(x)}{x}.$$
+
+@sub[width=0.45,boxed=True]{1,2}
+Math formula in markdown
+$$
+f(x) = \frac{\sin(x)}{x}.
+$$
+@endslide
+
+@slide
+Conclusion
+@sub[width=0.25,pos=center]{1}
+
+Enumeration in markdown:
+
+* 1 Un
+
+* 2 Deux
+
+* 3 Trois
+
+@endslide
