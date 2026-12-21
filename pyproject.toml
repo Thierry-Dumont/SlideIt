@@ -3,7 +3,7 @@ requires = ["hatchling >= 1.26"]
 build-backend = "hatchling.build"
 [project]
 name='SlideIt'
-version='0.1.10'
+version='0.1.11'
 authors = [
   { name="Thierry Dumont", email="thierry@thierry-dumont.fr" },
 ]
@@ -19,8 +19,8 @@ license = "GPL-3.0-or-later"
 license-files = ["LICENSE"]
 
 [project.urls]
-Homepage = "https://github.com/Thierry-Dumont/SlideMaker"
-Issues = "https://github.com/Thierry-Dumont/SlideMaker/issues"
+Homepage = "https://github.com/Thierry-Dumont/SlideIt"
+Issues = "https://github.com/Thierry-Dumont/SlideIt/issues"
  
 [project.scripts]
 slideit = "SlideIt:main"
