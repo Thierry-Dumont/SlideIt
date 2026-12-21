@@ -3,7 +3,7 @@ lang: english
 
 @first_page
 author: Thierry Dumont
-title: "SlideMaker: write slides with no pain"
+title: "SlideIt: write slides with no pain"
 date: \today
 
 @slide
@@ -14,9 +14,33 @@ A slide starts with
 ```
 @-slide
 ```
+
+and ends with:
+```
+@-endslide
+```
 @endslide
 
 @slide
+A slide contains \texttt{sub}s:
+@sub[type=tex]{1}
+
+
+
+A minimal \texttt{sub} is just decared as:
+
+\begin{texttt}
+@-sub\{pos\}
+\end{texttt}
+
+\{pos\} is an integer >0.
+
+@sub{2}
+\texttt{sub}s will be 
+
+@endslide
+@slide
+A slide contains subs
 @sub[type=tex]{1,0}
 %
 AAAA

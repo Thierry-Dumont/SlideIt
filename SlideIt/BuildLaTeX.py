@@ -28,7 +28,7 @@ def slide2latex(sl):
     for k in sorted(dsubs.keys()):
  
         l=BuildLaTeXMultiple(dsubs[k])
-        LaTeX.append(l)
+        LaTeX.append(l+"\n")
         #
     ## end slide --------------------
     LaTeX.append("\\end{frame}")
